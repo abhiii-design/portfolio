@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abhign Editz | Video Editor </title>
+  <meta name="description" content="Portfolio of Alex Morgan, Full-Stack Developer.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a class="nav__brand" href="#home">Alex Morgan</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav aria-label="Main">
+        <ul class="nav__menu" id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#work">My Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-name">
+      <!-- Decorative background -->
+      <div class="hero__gradient" aria-hidden="true">
+        <span class="glow glow--one"></span>
+        <span class="glow glow--two"></span>
+        <span class="glow glow--three"></span>
+      </div>
+      <canvas class="hero__particles" id="particles" aria-hidden="true"></canvas>
+
+      <!-- Content: edit your details here -->
+      <div class="hero__content">
+        <h1 class="hero__name" id="hero-name">Abhign Editz</h1>
+        <p class="hero__title">Video Editor</p>
+        <p class="hero__tagline">I edit with intention, bringing ideas to life through rhythm, visuals, and storytelling.</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#work">View My Work</a>
+          <a class="btn btn--secondary" href="#contact">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="container about__layout reveal">
+        <div>
+          <h2 class="section__title" id="about-heading">About Me</h2>
+          <p class="about__text">I'm a professional video editor and motion designer who turns raw footage and rough ideas into stories people want to watch. My approach to cinematic editing starts with the narrative: finding the emotional thread, then shaping pace, sound and colour around it so every cut has a reason to be there.</p>
+          <p class="about__text">Alongside editing, I design motion graphics and SaaS animations that make complex products feel clear and effortless. From animated explainers and interface walkthroughs to commercials and social content, I combine strong storytelling with polished movement to hold attention and get the message across.</p>
+        </div>
+        <ul class="about__skills">
+          <li><h3>Cinematic Editing</h3><p>Rhythm, colour and sound that give footage a film-like feel.</p></li>
+          <li><h3>Motion Graphics</h3><p>Titles, transitions and animated design with purpose.</p></li>
+          <li><h3>SaaS Animations</h3><p>Product demos and explainers that make features click.</p></li>
+          <li><h3>Storytelling</h3><p>A clear beginning, middle and end, whatever the runtime.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section work" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <h2 class="section__title reveal" id="work-heading">My Work</h2>
+        <div id="work-rows"></div>
+      </div>
+    </section>
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact__inner reveal">
+        <h2 class="section__title" id="contact-heading">Contact Me</h2>
+        <p class="contact__intro">Have a project in mind? Choose how you'd like to reach me.</p>
+
+        <div class="contact__options">
+          <div class="contact-card" data-contact="email">
+            <button class="contact-card__toggle" type="button" aria-expanded="false" aria-controls="email-panel">
+              <span class="contact-card__name">Gmail</span>
+              <span class="contact-card__hint">Show my email address</span>
+              <span class="contact-card__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="contact-card__panel" id="email-panel" hidden>
+              <p class="contact-card__value"></p>
+              <div class="contact-card__actions">
+                <button class="btn btn--secondary" type="button" data-copy>Copy</button>
+                <a class="btn btn--primary" data-open target="_blank" rel="noopener">Open Gmail</a>
+              </div>
+              <p class="contact-card__status" role="status"></p>
+            </div>
+          </div>
+          <!--<div class="contact-card" data-contact="whatsapp">
+            <button class="contact-card__toggle" type="button" aria-expanded="false" aria-controls="whatsapp-panel">
+              <span class="contact-card__name">WhatsApp</span>
+              <span class="contact-card__hint">Show my WhatsApp number</span>
+              <span class="contact-card__icon" aria-hidden="true">+</span>
+            </button>
+            <div class="contact-card__panel" id="whatsapp-panel" hidden>
+              <p class="contact-card__value"></p>
+              <div class="contact-card__actions">
+                <button class="btn btn--secondary" type="button" data-copy>Copy</button>
+                <a class="btn btn--primary" data-open target="_blank" rel="noopener">Start Chat</a>
+              </div>-->
+              <p class="contact-card__status" role="status"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <p>&copy; <span id="year">2026</span> <span id="footer-name">Abhign Editz</span>. All rights reserved.</p>
+      <a href="#home">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="video-modal" aria-labelledby="modal-title">
+    <div class="modal__header">
+      <h2 class="modal__title" id="modal-title"></h2>
+      <button class="icon-btn" type="button" id="modal-close" aria-label="Close video">&times;</button>
+    </div>
+    <div class="modal__frame" id="modal-frame"></div>
+    <a class="modal__link" id="modal-link" target="_blank" rel="noopener">Watch on YouTube</a>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
